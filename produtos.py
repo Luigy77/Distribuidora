@@ -30,7 +30,7 @@ def conectar():
 
 def criar_tabelas(conn):
     """Cria as tabelas na primeira execução (IF NOT EXISTS evita recriar)."""
-    conn.executescript("""
+    conn.executescript(""" 
         CREATE TABLE IF NOT EXISTS produtos (
             id      INTEGER PRIMARY KEY AUTOINCREMENT,
             nome    TEXT    NOT NULL,

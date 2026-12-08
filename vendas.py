@@ -24,7 +24,7 @@ def cadastrar_cliente(conn):
     while True:
         digitos = somente_digitos(ler_texto("CPF: "))
         if len(digitos) == 11:
-            break
+            break 
         print("Erro: o CPF deve ter 11 números.")
     # padroniza: 12345678900 -> 123.456.789-00
     cpf = f"{digitos[:3]}.{digitos[3:6]}.{digitos[6:9]}-{digitos[9:]}"

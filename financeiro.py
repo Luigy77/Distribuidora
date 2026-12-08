@@ -47,7 +47,7 @@ def ler_inteiro(mensagem, minimo=0):
         try:
             valor = int(input(mensagem).strip())
         except ValueError:
-            print("Erro: digite um número inteiro.")
+            print("Erro: digite um número inteiro.") 
             continue
         if valor < minimo:
             print(f"Erro: o valor mínimo permitido é {minimo}.")
