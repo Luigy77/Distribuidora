@@ -68,7 +68,7 @@ def ler_decimal(mensagem, permitir_zero=True):
             print("Erro: valor inválido.")
             continue
         if valor < 0:
-            print("Erro: o valor não pode ser negativo.")
+            print("Erro: o valor não pode ser negativo.") 
             continue
         if valor == 0 and not permitir_zero:
             print("Erro: o valor deve ser maior que zero.")

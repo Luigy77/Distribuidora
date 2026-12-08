@@ -11,7 +11,7 @@ import sqlite3
 import vendas
 import financeiro
 from financeiro import (formatar_moeda, ler_texto, ler_inteiro, ler_decimal,
-                        confirmar, escolher_produto)
+                        confirmar, escolher_produto) 
 
 # O banco fica na mesma pasta do programa, não importa de onde você execute.
 CAMINHO_BANCO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gml.db")

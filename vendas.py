@@ -4,7 +4,7 @@ vendas.py - Cadastro de clientes e registro de vendas.
 Importa apenas o financeiro.py (funções auxiliares).
 """
 
-import sqlite3
+import sqlite3 
 from financeiro import (formatar_moeda, formatar_data, data_agora, ler_texto,
                         ler_inteiro, confirmar, escolher_produto)
 
